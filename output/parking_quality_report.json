@@ -1,0 +1,25 @@
+{
+  "total_records": 400,
+  "original_parking_metrics": 47,
+  "additional_estimated_metrics": 251,
+  "confidence_counts": {
+    "unavailable": 102,
+    "medium_spatial_candidate": 251,
+    "high_operator_match": 47
+  },
+  "coverage_by_brand": {
+    "toom": {
+      "medium_spatial_candidate": 176,
+      "unavailable": 89,
+      "high_operator_match": 28
+    },
+    "hornbach": {
+      "unavailable": 13,
+      "medium_spatial_candidate": 75,
+      "high_operator_match": 19
+    }
+  },
+  "maximum_distance_m": 50,
+  "minimum_area_m2": 300,
+  "rejected_parking_features": 97
+}

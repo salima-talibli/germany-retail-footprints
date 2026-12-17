@@ -1,0 +1,10 @@
+requests
+geopandas
+shapely>=2.1
+pyproj
+pandas
+sqlalchemy
+psycopg[binary]
+geoalchemy2
+pytest
+python-dotenv

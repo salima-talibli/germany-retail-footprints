@@ -1,0 +1,43 @@
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: iris-postgis-test
+
+    environment:
+      POSTGRES_DB: iris_dev
+      POSTGRES_USER: iris_user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+
+    volumes:
+      - iris_test_pgdata:/var/lib/postgresql/data
+      - ./sql/01_create_staging.sql:/docker-entrypoint-initdb.d/99_create_staging.sql:ro
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U iris_user -d iris_dev -h 127.0.0.1"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  app:
+    image: task-cre-35:1.0
+
+    environment:
+      DB_URI: postgresql+psycopg://iris_user:${POSTGRES_PASSWORD}@db:5432/iris_dev
+
+    volumes:
+      - ./data:/app/data:ro
+      - ./output:/app/output:ro
+      - ./output/fresh_db_test:/app/test_reports
+
+    depends_on:
+      db:
+        condition: service_healthy
+
+    command:
+      - python
+      - -c
+      - "import load_to_postgis as loader; from pathlib import Path; loader.REPORT_FILE = Path('/app/test_reports/database_load_report.json'); loader.main()"
+
+volumes:
+  iris_test_pgdata:

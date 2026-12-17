@@ -1,0 +1,12 @@
+{
+  "mode": "offline_fixture",
+  "source_features": 365,
+  "processed_stores": 2,
+  "valid_buildings": 289,
+  "valid_parking_polygons": 74,
+  "rejected_features": 0,
+  "network_requests": 0,
+  "database_writes": 0,
+  "execution_time_seconds": 0.08,
+  "success": true
+}

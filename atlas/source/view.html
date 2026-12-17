@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="@@POLICY@@">
+  <meta name="color-scheme" content="light">
+  <title>Store footprint atlas · Project IRIS</title>
+  <style>@@CSS@@</style>
+</head>
+<body>
+<a class="skip" href="#search">Skip to store search</a>
+<a class="skip" href="#map">Skip to the map</a>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="i-brand" viewBox="0 0 24 24"><path d="M2 19 7 5l5 4 5-5 5 2m-19 9 6-4 4 2 6-5M8 21l5-4 7-2"/></symbol>
+ <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+ <symbol id="i-share" viewBox="0 0 24 24"><path d="m8 13 8-5m-8 5 8 4"/><circle cx="5" cy="13" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/></symbol>
+ <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 5h16v15H4zM8 9h8m-8 4h8m-8 3h5"/></symbol>
+ <symbol id="i-compare" viewBox="0 0 24 24"><path d="M3 5h7v14H3zM14 5h7v14h-7z"/></symbol>
+ <symbol id="i-fit" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></symbol>
+ <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 7h6m5 0h7M3 17h11m5 0h2"/><circle cx="11" cy="7" r="2"/><circle cx="16" cy="17" r="2"/></symbol>
+</svg>
+<header class="mast">
+  <div class="brand"><span class="brandmark"><svg aria-hidden="true"><use href="#i-brand"/></svg></span>Project IRIS <span class="taskid">TASK-CRE-35</span></div>
+  <nav aria-label="Atlas tools">
+    <button id="methodsBtn" class="topbtn"><svg aria-hidden="true"><use href="#i-list"/></svg>Methods</button>
+    <button id="shareBtn" class="topbtn"><svg aria-hidden="true"><use href="#i-share"/></svg>Share view</button>
+    <button id="exportBtn" class="topbtn primary"><svg aria-hidden="true"><use href="#i-download"/></svg>Export CSV</button>
+  </nav>
+</header>
+<main class="page">
+ <section class="intro" aria-label="Atlas title">
+  <div><p class="eyebrow">Germany <span> / </span> Commercial real estate</p><h1>Store footprint atlas</h1>
+  <p class="subtitle">Building footprints and surface parking at HORNBACH and toom sites.</p></div>
+  <div class="intro-meta"><span>OSM snapshot</span><strong id="snapshotDate">25 Nov 2026</strong></div>
+ </section>
+ <section class="metrics" aria-label="Statistics for filtered records">
+  <div class="metric"><h2 id="recordLabel">Filtered source records</h2><strong id="kN">—</strong><span id="kLoc">Provisional locations</span></div>
+  <div class="metric"><h2>Building footprint proxies</h2><strong id="kRoof">—</strong><span id="kRoofSub">Gross footprint area</span></div>
+  <div class="metric parking-metric"><h2>Parking evidence <span id="parkingDen"></span></h2><div class="park-nums">
+    <div><i class="dot tag"></i><strong id="kTag">—</strong><span>Tag match</span></div>
+    <div><i class="dot estimate"></i><strong id="kEst">—</strong><span>Estimate</span></div>
+    <div><i class="dot unknown"></i><strong id="kMiss">—</strong><span>Unavailable</span></div>
+  </div><div id="parkingBar" class="stackbar" aria-hidden="true"></div></div>
+ </section>
+ <div class="workspace">
+  <section class="map-panel panel" id="mapPanel" aria-label="Geographic view">
+   <div class="map-head">
+    <div><h2 id="mapTitle">National overview</h2><div id="mapSub" class="muted">Germany · provisional and source records</div></div>
+    <label id="colorWrap" class="inlinefield">Color by <select id="color"><option value="parking">Parking evidence</option><option value="brand">Brand group</option><option value="roof">Roof classification</option></select></label>
+    <button id="backResults" class="small" hidden>Back to results</button>
+   </div>
+   <div id="mapFrame" class="map-frame">
+    <svg id="map" role="group" tabindex="0" aria-label="Map. Arrow keys pan. Plus and minus zoom. Tab to a marker and press Enter to inspect it." xmlns="http://www.w3.org/2000/svg">
+     <defs>
+      <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="7" height="7" fill="#f5ddb4"/><path d="M0 0V7" stroke="#986016" stroke-width="2"/></pattern>
+      
+     </defs>
+     <g id="basemap" aria-hidden="true"></g><g id="local" aria-hidden="true"></g><g id="overlayWorld" aria-hidden="true"></g>
+     <g id="cities" aria-hidden="true"></g><g id="markers" role="group" aria-label="Store markers and clusters"></g><g id="annotation" aria-hidden="true"></g>
+    </svg>
+    <div class="map-controls" aria-label="Map navigation"><button id="plus" aria-label="Zoom in" title="Zoom in">+</button><button id="minus" aria-label="Zoom out" title="Zoom out">−</button><button id="fit" aria-label="Fit filtered records" title="Fit filtered records"><svg aria-hidden="true"><use href="#i-fit"/></svg></button></div>
+    <div class="compass" aria-label="Grid north is up"><span>N</span><i></i></div>
+    <button id="groupBack" class="map-return" hidden>Return to overview</button>
+    <div id="scale" class="scale" aria-label="Map scale"><span id="scaleText"></span><i id="scaleLine"></i></div>
+    <div id="mapCaption" class="map-caption">ETRS89 / UTM 32N</div>
+   </div>
+   <div id="legend" class="legend" aria-label="Map legend"></div>
+   <div id="layers" class="layers" hidden><strong>Layers</strong>
+    <label><input type="checkbox" value="store" checked>Store</label><label><input type="checkbox" value="roof" checked>Roof</label>
+    <label><input type="checkbox" value="parking" checked>Matched parking</label><label><input type="checkbox" value="estimated_parking" checked>Estimate</label>
+    <label><input type="checkbox" value="context" checked>Nearby context</label>
+   </div>
+   <div class="map-actions"><button id="home" class="text-btn">National overview</button><button id="siteFit" class="text-btn" hidden>Fit site</button>
+    <button id="jump" class="text-btn phone-only">Find a store ↓</button><button id="jumpEvidence" class="text-btn phone-only" hidden>View evidence ↓</button>
+    <span id="mapScope" class="muted"></span></div>
+  </section>
+  <aside class="inspector panel" id="inspector" aria-label="Store search and evidence">
+   <div class="tabs" role="group" aria-label="Inspector view"><button id="findTab" aria-pressed="true">Find a store</button><button id="evidenceTab" aria-pressed="false" disabled>Site evidence</button></div>
+   <section id="finder">
+    <div class="searchbox"><svg aria-hidden="true"><use href="#i-search"/></svg><label class="sr" for="search">Search city, address, store or OSM ID</label><input id="search" type="search" placeholder="City, address or OSM ID" autocomplete="off" maxlength="180"></div>
+    <div class="toolrow"><button id="filterBtn" class="small" aria-expanded="false" aria-controls="filterControls"><svg aria-hidden="true"><use href="#i-filter"/></svg><span id="filterLabel">Filters</span></button>
+    <label class="sr" for="sort">Sort results</label><select id="sort"><option value="name">Location A–Z</option><option value="roof">Largest footprint</option><option value="parking">Largest parking area</option><option value="review">Review reasons first</option></select></div>
+    <div id="filterControls" class="filter-grid" hidden>
+     <label>Search mode<select id="scope"><option value="smart">Prefer exact city</option><option value="all">All text matches</option><option value="city">City field only</option></select></label>
+     <label>Brand<select id="brand"><option value="">Both brands</option><option value="hornbach">HORNBACH</option><option value="toom">toom</option></select></label>
+     <label>Parking<select id="parking"><option value="">All evidence</option><option value="high_operator_match">Operator / brand tag</option><option value="medium_spatial_candidate">Spatial estimate</option><option value="unavailable">Unavailable</option></select></label>
+     <label>Roof<select id="roof"><option value="">All associations</option><option value="spatial_candidate">Spatial candidate</option><option value="shared_building_footprint">Shared building</option><option value="weak_overlap_requires_review">Weak overlap</option><option value="shared_building_weak_overlap_review">Shared and weak</option><option value="unavailable">Unavailable</option></select></label>
+     <label class="wide">Review reason<select id="flag"><option value="">All records</option><option value="any">Any review reason</option><option value="shared">Shared roof</option><option value="weak">Weak roof overlap</option><option value="duplicate">Unresolved duplicate</option><option value="secondary">Possible secondary facility</option></select></label>
+     <label class="check wide"><input id="canonical" type="checkbox">Provisional locations only</label>
+    </div>
+    <div id="filterSummary" class="filter-summary" hidden><span id="filterText"></span><button id="clearFilters" class="text-btn">Clear filters</button></div>
+    <div id="caseSection"><div class="sectionline"><h3>Review cases</h3><button id="compareBtn" class="text-btn"><svg aria-hidden="true"><use href="#i-compare"/></svg>Compare Berlin</button></div><div id="cases" class="case-grid"></div><button id="reviewQueue" class="text-btn">Review flagged records</button></div>
+    <div class="sectionline"><h3 id="resultCount" tabindex="-1" aria-live="polite">Results</h3><span id="resultPage" class="muted"></span></div>
+    <div id="results" class="results" aria-label="Filtered store list"></div>
+    <div id="pager" class="pager"><button id="pagePrev" class="small">Previous page</button><button id="pageNext" class="small">Next page</button></div>
+   </section>
+   <section id="detailPane" hidden aria-label="Selected store evidence"></section>
+   <section id="clusterPane" hidden aria-label="Records in this cluster"></section>
+  </aside>
+ </div>
+ <footer><span>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a> · ODbL</span>
+  <span>Boundaries: world-geojson, Simplemaps and Natural Earth · City labels: GeoNames</span><button id="reset" class="text-btn">Reset atlas</button></footer>
+</main>
+<dialog id="methodsDialog" aria-labelledby="methodsTitle"><div class="modal-head"><h2 id="methodsTitle">Methods and sources</h2><button class="close" aria-label="Close methods" data-close="methodsDialog">×</button></div>
+ <div class="modal-body">
+  <h3>Source records and provisional locations</h3><p>The 25 November 2026 Overpass snapshot contains 400 OSM records in Germany. One direct site member is linked to its parent, leaving 399 provisional locations. Seven other pairs await review. Coverage depends on OSM tagging. Physical store counts and ownership have not been independently verified.</p>
+  <h3>Roofs and parking</h3><p>Footprint area is the union of matched buildings, measured in EPSG:25832. A point must be covered by a building. A polygon must intersect it with positive area. Shared buildings include the whole mapped footprint. Intersections below 1 m² or below 1% of a building are retained and flagged. A usable solar area requires a separate assessment.</p>
+  <p>Matched surface parking has compatible operator or brand tags and excludes private or prohibited access. An estimate needs customer access, at least 300 m², a distance of at most 50 m, and no conflicting operator or equally close or closer discovered target store. Missing metrics mean that no area was accepted. Parking tags do not establish exclusive use.</p>
+  <h3>Review reasons</h3><p>The atlas includes 25 shared roofs in its review filter alongside the 17 records flagged by the pipeline for weak overlap, duplicate review or a possible secondary facility. A record may have several reasons. Peer distances come from the submission’s duplicate review report.</p>
+  <h3>What the map draws</h3><p>The map uses ETRS89 / UTM zone 32N and grid north. Scale bars show projected metres. Context includes up to 120 other extracted building or parking polygons within 180 m, simplified for display. Source addresses label the site. Local road centerlines and imagery were not part of the extract.</p>
+  <p>The drawing rounds store and feature vertices to 1 cm, overlap vertices to 0.01 mm and context vertices to 0.5 m. The finer overlap encoding preserves narrow intersections. Map accuracy depends on the original OSM mapping. Listed measurements retain the submitted values. Parcel boundaries, tenant allocations and PV capacity are outside this dataset.</p>
+  <h3>Attribution and source data</h3><ul>
+   <li>Retail sites and geometry: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>, ODbL 1.0, via Overpass. Object links open the current OSM page. Snapshot time: <span id="exactTime"></span>.</li>
+   <li>German national outline: <a href="https://github.com/georgique/world-geojson" target="_blank" rel="noopener noreferrer">world-geojson</a>, GPL-3.0. The source download includes the geometry used and its licence. <button id="boundarySource" class="text-btn">Download boundary source</button></li>
+   <li>State lines: <a href="https://simplemaps.com/gis/country/de" target="_blank" rel="noopener noreferrer">Simplemaps</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. The atlas derives internal boundaries from their state polygons. Neighboring countries: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a>, public domain, 1:50 million for neighboring countries, with 1:110 million <a href="https://github.com/topojson/world-atlas" target="_blank" rel="noopener noreferrer">World Atlas</a> geometry for the wider region. Generalized boundaries support orientation.</li>
+   <li>City coordinates: <a href="https://www.geonames.org/DE/largest-cities-in-germany.html" target="_blank" rel="noopener noreferrer">GeoNames</a>, CC BY 4.0. City names are shown in German where applicable.</li>
+  </ul>
+  <h3>Keyboard and touch</h3><p>Tab to the map and use the arrows to pan or + and − to zoom. Tab to a marker, move between markers with the arrows, and use Enter or Space to inspect it. Use one finger to pan inside the map or two to pinch. The result list also works with arrows, Home and End.</p>
+ </div></dialog>
+<dialog id="shareDialog" aria-labelledby="shareTitle"><div class="modal-head"><h2 id="shareTitle">Save or open a view</h2><button class="close" aria-label="Close saved views" data-close="shareDialog">×</button></div><div class="modal-body">
+ <p>Keep this view with a copy of the HTML. The view code includes the filters, selected feature, map center, zoom and layers.</p><label class="formlabel">View code<textarea id="viewCode" rows="4" spellcheck="false"></textarea></label>
+ <div class="modal-actions"><button id="copyCode" class="green">Copy current view</button><button id="openCode">Open entered view</button></div><p id="shareStatus" role="status"></p></div></dialog>
+<dialog id="compareDialog" class="compare-dialog" aria-labelledby="compareTitle"><div class="modal-head"><div><p class="eyebrow">Berlin</p><h2 id="compareTitle">Two sites at the same scale</h2></div><button class="close" aria-label="Close comparison" data-close="compareDialog">×</button></div>
+ <div class="modal-body"><div id="comparison" class="compare-grid"></div><p class="comparison-note">Purple shows the gross roof footprint. Blue shows operator-tagged parking. Amber hatching shows a spatial estimate.</p></div></dialog>
+<div id="announce" class="sr" role="status" aria-live="polite"></div><noscript>This offline atlas needs JavaScript to draw its embedded map.</noscript>
+@@DATA@@
+<script>@@APP@@</script>
+</body></html>

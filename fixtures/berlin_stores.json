@@ -1,0 +1,122 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-25T18:40:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 2642243462,
+      "lat": 52.5223479,
+      "lon": 13.4655699,
+      "tags": {
+        "addr:city": "Berlin",
+        "addr:housenumber": "44",
+        "addr:postcode": "10249",
+        "addr:street": "Hermann-Blankenstein-Straße",
+        "brand": "toom Baumarkt",
+        "brand:wikidata": "Q2442970",
+        "brand:wikipedia": "de:Toom Baumarkt",
+        "check_date": "2026-09-12",
+        "check_date:opening_hours": "2026-09-12",
+        "name": "toom Baumarkt",
+        "opening_hours": "Mo-Th,Sa 08:00-20:00; Fr 08:00-20:00",
+        "phone": "+49 30 46776210",
+        "shop": "doityourself",
+        "short_name": "toom",
+        "toilets:wheelchair": "yes",
+        "website": "http://toom.de",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 288125111,
+      "bounds": {
+        "minlat": 52.5655476,
+        "minlon": 13.472317,
+        "maxlat": 52.5664838,
+        "maxlon": 13.4762905
+      },
+      "nodes": [
+        5225441985,
+        2916638744,
+        5225441983,
+        5225441980,
+        5225441982,
+        5225441981,
+        5225441979,
+        5225441984,
+        2916639031,
+        2916639030,
+        5225441985
+      ],
+      "geometry": [
+        {
+          "lat": 52.5657999,
+          "lon": 13.4762043
+        },
+        {
+          "lat": 52.566112,
+          "lon": 13.4762905
+        },
+        {
+          "lat": 52.5661934,
+          "lon": 13.4755391
+        },
+        {
+          "lat": 52.566237,
+          "lon": 13.4755544
+        },
+        {
+          "lat": 52.5664838,
+          "lon": 13.4731229
+        },
+        {
+          "lat": 52.5661833,
+          "lon": 13.4723724
+        },
+        {
+          "lat": 52.5659366,
+          "lon": 13.472317
+        },
+        {
+          "lat": 52.5658683,
+          "lon": 13.4723956
+        },
+        {
+          "lat": 52.5655476,
+          "lon": 13.4754924
+        },
+        {
+          "lat": 52.5658584,
+          "lon": 13.4755696
+        },
+        {
+          "lat": 52.5657999,
+          "lon": 13.4762043
+        }
+      ],
+      "tags": {
+        "addr:city": "Berlin",
+        "addr:country": "DE",
+        "addr:housenumber": "10",
+        "addr:postcode": "13088",
+        "addr:street": "Malchower Chaussee",
+        "addr:suburb": "Stadtrandsiedlung Malchow",
+        "brand": "HORNBACH",
+        "brand:wikidata": "Q685926",
+        "brand:wikipedia": "en:Hornbach (retailer)",
+        "check_date:opening_hours": "2024-10-01",
+        "name": "Hornbach",
+        "opening_hours": "Mo-Fr 07:00-20:00; Sa 08:00-20:00",
+        "phone": "+49 30 9240480",
+        "shop": "doityourself",
+        "website": "https://www.hornbach.de/cms/de/de/mein_hornbach/hornbach_maerkte/hornbach-berlin-weissensee.html",
+        "wheelchair": "yes"
+      }
+    }
+  ]
+}

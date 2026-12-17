@@ -1,0 +1,74 @@
+[
+  {
+    "source_id": "osm/node/2642243462",
+    "name": "toom Baumarkt",
+    "brand": "toom",
+    "city": "Berlin",
+    "postcode": "10249",
+    "street": "Hermann-Blankenstein-Straße",
+    "house_number": "44",
+    "easting": 802903.23,
+    "northing": 5828513.63,
+    "crs": "EPSG:25832",
+    "roof_footprint_proxy_m2": 19176.28,
+    "roof_status": "shared_building_footprint",
+    "parking_area_m2": null,
+    "parking_status": "unverified",
+    "building_source_ids": [
+      "relation/2671992"
+    ],
+    "parking_source_ids": [],
+    "unverified_parking_ids": [
+      "way/42691643",
+      "way/183968425",
+      "way/617358857",
+      "way/617358858"
+    ],
+    "store_geometry_wkt": "POINT (802903.2307106894 5828513.632710407)",
+    "source": "OpenStreetMap / Overpass API",
+    "source_license": "ODbL",
+    "store_data_timestamp": "2026-11-25T18:40:20Z",
+    "nearby_data_timestamp": "2026-11-25T18:51:33Z"
+  },
+  {
+    "source_id": "osm/way/288125111",
+    "name": "Hornbach",
+    "brand": "hornbach",
+    "city": "Berlin",
+    "postcode": "13088",
+    "street": "Malchower Chaussee",
+    "house_number": "10",
+    "easting": 803193.36,
+    "northing": 5833402.98,
+    "crs": "EPSG:25832",
+    "roof_footprint_proxy_m2": 13005.42,
+    "roof_status": "spatial_candidate",
+    "parking_area_m2": 9830.79,
+    "parking_status": "operator_or_brand_match",
+    "building_source_ids": [
+      "way/288125081",
+      "way/288125082",
+      "way/288125083",
+      "way/288125085",
+      "way/288125087",
+      "way/288125088",
+      "way/288125089",
+      "way/288125091",
+      "way/288125101",
+      "way/288125106",
+      "way/288125110"
+    ],
+    "parking_source_ids": [
+      "way/288125137"
+    ],
+    "unverified_parking_ids": [
+      "way/141573841",
+      "way/326746318"
+    ],
+    "store_geometry_wkt": "POLYGON ((803324.0683898941 5833387.822893922, 803327.7501733628 5833422.874073134, 803276.2977470709 5833428.758028057, 803277.0327811853 5833433.668343621, 803110.6508275317 5833450.866440697, 803061.896411096 5833414.310216486, 803059.8472938803 5833386.6577388, 803065.6421492229 5833379.397169086, 803277.5959937854 5833356.784166623, 803280.6775966666 5833391.652923742, 803324.0683898941 5833387.822893922))",
+    "source": "OpenStreetMap / Overpass API",
+    "source_license": "ODbL",
+    "store_data_timestamp": "2026-11-25T18:40:20Z",
+    "nearby_data_timestamp": "2026-11-25T18:51:33Z"
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "original_osm_records": 400,
+  "preserved_source_records": 400,
+  "consolidated_alias_records": 1,
+  "provisional_location_records": 399,
+  "remaining_duplicate_review_pairs": 7,
+  "secondary_facility_candidates": 9,
+  "duplicate_status_counts": {
+    "no_duplicate_detected": 387,
+    "requires_review": 11,
+    "site_member_duplicate": 1,
+    "canonical_site_relation": 1
+  },
+  "consolidated_records": [
+    {
+      "canonical_id": "osm/relation/3581506",
+      "alias_id": "osm/way/266739063",
+      "reason": "same_brand_direct_site_member"
+    }
+  ],
+  "review_pairs": [
+    {
+      "first_id": "node/6614925037",
+      "second_id": "way/276716321",
+      "brand": "hornbach",
+      "distance_m": 77.71,
+      "first_name": "Hornbach Drive In",
+      "second_name": "Hornbach",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "node/11435341891",
+      "second_id": "way/1232728098",
+      "brand": "hornbach",
+      "distance_m": 71.88,
+      "first_name": "Hornbach Abholzentrum",
+      "second_name": "Hornbach Drive In Baustoffzentrum",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "node/11435341891",
+      "second_id": "way/1239444840",
+      "brand": "hornbach",
+      "distance_m": 38.15,
+      "first_name": "Hornbach Abholzentrum",
+      "second_name": "Hornbach Binzen",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "way/23740483",
+      "second_id": "way/48580199",
+      "brand": "hornbach",
+      "distance_m": 62.62,
+      "first_name": "Hornbach",
+      "second_name": "Hornbach",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "way/30977581",
+      "second_id": "way/1133584487",
+      "brand": "hornbach",
+      "distance_m": 81.5,
+      "first_name": "Hornbach",
+      "second_name": "Hornbach",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "way/95910952",
+      "second_id": "way/1251557822",
+      "brand": "hornbach",
+      "distance_m": 53.71,
+      "first_name": "Hornbach",
+      "second_name": "Hornbach Baustoff-Zentrum",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "way/1232728098",
+      "second_id": "way/1239444840",
+      "brand": "hornbach",
+      "distance_m": 63.02,
+      "first_name": "Hornbach Drive In Baustoffzentrum",
+      "second_name": "Hornbach Binzen",
+      "status": "requires_review"
+    }
+  ]
+}

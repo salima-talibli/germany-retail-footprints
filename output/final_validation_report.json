@@ -1,0 +1,38 @@
+{
+  "total_records": 400,
+  "unique_source_ids": 400,
+  "validation_issues": 0,
+  "brand_counts": {
+    "hornbach": 107,
+    "toom": 293
+  },
+  "missing_roof_records": [
+    "osm/node/6614925037"
+  ],
+  "parking_coverage_by_brand": {
+    "toom": {
+      "total": 293,
+      "available": 28
+    },
+    "hornbach": {
+      "total": 107,
+      "available": 19
+    }
+  },
+  "duplicate_review_ids": [
+    "osm/node/6614925037",
+    "osm/node/11435341891",
+    "osm/way/23740483",
+    "osm/way/30977581",
+    "osm/way/48580199",
+    "osm/way/95910952",
+    "osm/way/266739063",
+    "osm/way/276716321",
+    "osm/way/1133584487",
+    "osm/way/1232728098",
+    "osm/way/1239444840",
+    "osm/way/1251557822",
+    "osm/relation/3581506"
+  ],
+  "issues": []
+}

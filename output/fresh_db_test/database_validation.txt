@@ -1,0 +1,72 @@
+BEGIN
+ database_name |        postgres_version        | postgis_version 
+---------------+--------------------------------+-----------------
+ iris_dev      | 16.4 (Debian 16.4-1.pgdg110+2) | 3.4.3
+(1 row)
+
+ total_records | unique_source_ids | duplicate_ids | provisional_locations 
+---------------+-------------------+---------------+-----------------------
+           400 |               400 |             0 |                   399
+(1 row)
+
+  brand   | source_records | roof_metrics | operator_matched_parking | estimated_parking | parking_unavailable 
+----------+----------------+--------------+--------------------------+-------------------+---------------------
+ hornbach |            107 |          106 |                       19 |                75 |                  13
+ toom     |            293 |          293 |                       28 |               176 |                  89
+(2 rows)
+
+   geometry_type   | available_geometries | missing_geometries | invalid_geometries | empty_geometries | incorrect_srid 
+-------------------+----------------------+--------------------+--------------------+------------------+----------------
+ estimated_parking |                  251 |                149 |                  0 |                0 |              0
+ parking           |                   47 |                353 |                  0 |                0 |              0
+ roof              |                  399 |                  1 |                  0 |                0 |              0
+ store             |                  400 |                  0 |                  0 |                0 |              0
+(4 rows)
+
+ roof_area_mismatches | parking_area_mismatches | estimated_parking_area_mismatches 
+----------------------+-------------------------+-----------------------------------
+                    0 |                       0 |                                 0
+(1 row)
+
+    parking_confidence    | records | percentage 
+--------------------------+---------+------------
+ high_operator_match      |      47 |      11.75
+ medium_spatial_candidate |     251 |      62.75
+ unavailable              |     102 |      25.50
+(3 rows)
+
+    duplicate_status     | records 
+-------------------------+---------
+ canonical_site_relation |       1
+ no_duplicate_detected   |     387
+ requires_review         |      11
+ site_member_duplicate   |       1
+(4 rows)
+
+ invalid_canonical_references 
+------------------------------
+                            0
+(1 row)
+
+ total_records | complete_addresses 
+---------------+--------------------
+           400 |                337
+(1 row)
+
+              indexname              |                                                            indexdef                                                             
+-------------------------------------+---------------------------------------------------------------------------------------------------------------------------------
+ commercial_poi_staging_pkey         | CREATE UNIQUE INDEX commercial_poi_staging_pkey ON iris_staging.commercial_poi_staging USING btree (source_id)
+ idx_commercial_poi_brand            | CREATE INDEX idx_commercial_poi_brand ON iris_staging.commercial_poi_staging USING btree (brand)
+ idx_commercial_poi_canonical        | CREATE INDEX idx_commercial_poi_canonical ON iris_staging.commercial_poi_staging USING btree (canonical_location_id)
+ idx_commercial_poi_est_parking_geom | CREATE INDEX idx_commercial_poi_est_parking_geom ON iris_staging.commercial_poi_staging USING gist (estimated_parking_geometry)
+ idx_commercial_poi_parking_geom     | CREATE INDEX idx_commercial_poi_parking_geom ON iris_staging.commercial_poi_staging USING gist (parking_geometry)
+ idx_commercial_poi_roof_geom        | CREATE INDEX idx_commercial_poi_roof_geom ON iris_staging.commercial_poi_staging USING gist (roof_geometry)
+ idx_commercial_poi_store_geom       | CREATE INDEX idx_commercial_poi_store_geom ON iris_staging.commercial_poi_staging USING gist (store_geometry)
+(7 rows)
+
+ locations_outside_approximate_germany_bounds 
+----------------------------------------------
+                                            0
+(1 row)
+
+COMMIT

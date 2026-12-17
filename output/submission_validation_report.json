@@ -1,0 +1,20 @@
+{
+  "total_source_records": 400,
+  "unique_source_ids": 400,
+  "provisional_locations": 399,
+  "roof_metrics_available": 399,
+  "parking_confidence_counts": {
+    "unavailable": 102,
+    "medium_spatial_candidate": 251,
+    "high_operator_match": 47
+  },
+  "duplicate_status_counts": {
+    "no_duplicate_detected": 387,
+    "requires_review": 11,
+    "site_member_duplicate": 1,
+    "canonical_site_relation": 1
+  },
+  "validation_issues": 0,
+  "issues": [],
+  "passed": true
+}

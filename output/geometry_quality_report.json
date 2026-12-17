@@ -1,0 +1,666 @@
+{
+  "source_features": 50391,
+  "valid_buildings": 46395,
+  "valid_parking_polygons": 3792,
+  "rejected_features": 109,
+  "issue_types": {
+    "Non-polygon geometry": 97,
+    "Geometry unavailable": 12
+  },
+  "issues": [
+    {
+      "source_id": "node/336747892",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1942465409",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/9806047717",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "relation/18638840",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    },
+    {
+      "source_id": "node/321680560",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/903520074",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/2280991093",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/239710744",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1178835615",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1423357644",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1423770529",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1425165734",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1437292663",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1693281336",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/2908892732",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/5023738522",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/6100070561",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/11155305578",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/12683943020",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/8420832084",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/12861783508",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/9876637521",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/10042309717",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1655063632",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/2315625304",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/3660302458",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/11514311627",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/253197646",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1228090398",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/4189599322",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/5892632623",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/12259609441",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/13816080833",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/298388479",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/343689252",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/420553230",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/459516721",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/506465256",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/520521351",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/520521413",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/881246564",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1366302164",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1979360283",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/2216629915",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/2401420960",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/2925204039",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/3254528319",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/3439679391",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/4455470069",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/5908263129",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/6151297933",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/6151297934",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/9170193313",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/10979439584",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/10979439587",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1584979348",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1990641550",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1990641688",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/2452609149",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/3588464625",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/11257390894",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/14064623135",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/738903656",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1229586796",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1492768478",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/7120375926",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/9517889376",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/9768003861",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/13302474648",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1270563836",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/10914565715",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/10914565724",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/311973544",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/759467270",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/761996848",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/282224325",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/357494137",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/4569892690",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/8451351612",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/13704195614",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "relation/13013753",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    },
+    {
+      "source_id": "node/3693891032",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/740166416",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/2022612736",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/2263208964",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/13603159751",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/361137243",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1035304177",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1218648230",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/11398319486",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/12473454177",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "relation/18356422",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    },
+    {
+      "source_id": "node/503294344",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/4730848290",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/9467282550",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/9467282551",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/9467282552",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/12317496758",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/595760210",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "node/1067737477",
+      "building": false,
+      "parking": true,
+      "error": "Non-polygon geometry"
+    },
+    {
+      "source_id": "relation/12946328",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    },
+    {
+      "source_id": "relation/12946331",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    },
+    {
+      "source_id": "relation/12946332",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    },
+    {
+      "source_id": "relation/12946334",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    },
+    {
+      "source_id": "relation/12946336",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    },
+    {
+      "source_id": "relation/12946337",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    },
+    {
+      "source_id": "relation/12946338",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    },
+    {
+      "source_id": "relation/12946339",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    },
+    {
+      "source_id": "relation/12946340",
+      "building": true,
+      "parking": false,
+      "error": "Geometry unavailable"
+    }
+  ]
+}

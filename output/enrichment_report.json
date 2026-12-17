@@ -1,0 +1,27 @@
+{
+  "source_stores": 400,
+  "processed_stores": 400,
+  "failed_stores": 0,
+  "rejected_source_features": 109,
+  "roof_metrics_available": 399,
+  "parking_metrics_available": 47,
+  "roof_status_counts": {
+    "spatial_candidate": 371,
+    "shared_building_footprint": 25,
+    "unavailable": 1,
+    "weak_overlap_requires_review": 3
+  },
+  "parking_status_counts": {
+    "unverified": 353,
+    "operator_or_brand_match": 47
+  },
+  "potential_duplicate_records": 13,
+  "secondary_facility_candidates": 9,
+  "brand_counts": {
+    "hornbach": 107,
+    "toom": 293
+  },
+  "requested_snapshot": "2026-11-25T20:10:37Z",
+  "complete": true,
+  "failures": []
+}

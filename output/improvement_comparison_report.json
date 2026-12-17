@@ -1,0 +1,52 @@
+{
+  "source_records_before": 400,
+  "source_records_after": 400,
+  "roof_status_before": {
+    "spatial_candidate": 375,
+    "shared_building_footprint": 24,
+    "unavailable": 1
+  },
+  "roof_status_after": {
+    "spatial_candidate": 371,
+    "shared_building_footprint": 25,
+    "unavailable": 1,
+    "weak_overlap_requires_review": 3
+  },
+  "updated_roof_classifications": 4,
+  "unexpected_changes": [],
+  "classification_changes": [
+    {
+      "source_id": "osm/node/684632141",
+      "name": "toom Baumarkt",
+      "city": "Sonneberg",
+      "roof_footprint_proxy_m2": 25460.84,
+      "previous_status": "spatial_candidate",
+      "updated_status": "shared_building_footprint"
+    },
+    {
+      "source_id": "osm/way/26413330",
+      "name": "HORNBACH",
+      "city": "Essen",
+      "roof_footprint_proxy_m2": 14819.52,
+      "previous_status": "spatial_candidate",
+      "updated_status": "weak_overlap_requires_review"
+    },
+    {
+      "source_id": "osm/way/267852569",
+      "name": "toom Baumarkt",
+      "city": "Grevenbroich",
+      "roof_footprint_proxy_m2": 8826.03,
+      "previous_status": "spatial_candidate",
+      "updated_status": "weak_overlap_requires_review"
+    },
+    {
+      "source_id": "osm/way/89133667",
+      "name": "Hornbach",
+      "city": "Garbsen",
+      "roof_footprint_proxy_m2": 11960.54,
+      "previous_status": "spatial_candidate",
+      "updated_status": "weak_overlap_requires_review"
+    }
+  ],
+  "passed": true
+}

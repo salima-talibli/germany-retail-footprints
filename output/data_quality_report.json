@@ -1,0 +1,733 @@
+{
+  "total_records": 400,
+  "unique_osm_ids": 400,
+  "brand_counts": {
+    "hornbach": 107,
+    "toom": 293
+  },
+  "valid_geometries": 400,
+  "geometry_issue_count": 0,
+  "complete_addresses": 337,
+  "incomplete_addresses": 63,
+  "missing_field_counts": {
+    "addr:city": 55,
+    "addr:street": 46,
+    "addr:housenumber": 47,
+    "addr:postcode": 54
+  },
+  "duplicate_candidate_count": 8,
+  "facility_candidate_count": 9,
+  "geometry_issues": [],
+  "missing_addresses": [
+    {
+      "source_id": "node/279107373",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/298540786",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/314660639",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/314874378",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/535076371",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber"
+      ]
+    },
+    {
+      "source_id": "node/582132478",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/604300137",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/661330405",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/683782708",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/684632141",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/903953648",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/1056999782",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/1349425813",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/1681443928",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/1693281981",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/2357664730",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/2860151266",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/3396690626",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/3791241152",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city"
+      ]
+    },
+    {
+      "source_id": "node/3842225325",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/4040317809",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/5339381325",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/5820333146",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/6520668561",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/6614925037",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/7519114831",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/7627537151",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/8180155299",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/11384344188",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/11435341891",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/11931073623",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/11968417452",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "node/14393391655",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/25787543",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/27258245",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/27273298",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/27566419",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/28823095",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city"
+      ]
+    },
+    {
+      "source_id": "way/32737201",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city"
+      ]
+    },
+    {
+      "source_id": "way/33197831",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city"
+      ]
+    },
+    {
+      "source_id": "way/35629723",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city"
+      ]
+    },
+    {
+      "source_id": "way/45985606",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city"
+      ]
+    },
+    {
+      "source_id": "way/49426902",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/54044388",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/60447212",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/91292398",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/92386939",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/92664740",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/103777319",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/118423276",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:housenumber"
+      ]
+    },
+    {
+      "source_id": "way/149316898",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/181180590",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/203243425",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city"
+      ]
+    },
+    {
+      "source_id": "way/222312876",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/224102560",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/257922298",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/276716321",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/829121409",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/889267755",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/1144902163",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/1232728098",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "way/1239444840",
+      "brand": "hornbach",
+      "missing_fields": [
+        "addr:city",
+        "addr:postcode"
+      ]
+    },
+    {
+      "source_id": "relation/3581506",
+      "brand": "toom",
+      "missing_fields": [
+        "addr:city",
+        "addr:street",
+        "addr:housenumber",
+        "addr:postcode"
+      ]
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "first_id": "node/6614925037",
+      "second_id": "way/276716321",
+      "brand": "hornbach",
+      "distance_m": 77.71,
+      "first_name": "Hornbach Drive In",
+      "second_name": "Hornbach",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "node/11435341891",
+      "second_id": "way/1232728098",
+      "brand": "hornbach",
+      "distance_m": 71.88,
+      "first_name": "Hornbach Abholzentrum",
+      "second_name": "Hornbach Drive In Baustoffzentrum",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "node/11435341891",
+      "second_id": "way/1239444840",
+      "brand": "hornbach",
+      "distance_m": 38.15,
+      "first_name": "Hornbach Abholzentrum",
+      "second_name": "Hornbach Binzen",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "way/23740483",
+      "second_id": "way/48580199",
+      "brand": "hornbach",
+      "distance_m": 62.62,
+      "first_name": "Hornbach",
+      "second_name": "Hornbach",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "way/30977581",
+      "second_id": "way/1133584487",
+      "brand": "hornbach",
+      "distance_m": 81.5,
+      "first_name": "Hornbach",
+      "second_name": "Hornbach",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "way/95910952",
+      "second_id": "way/1251557822",
+      "brand": "hornbach",
+      "distance_m": 53.71,
+      "first_name": "Hornbach",
+      "second_name": "Hornbach Baustoff-Zentrum",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "way/266739063",
+      "second_id": "relation/3581506",
+      "brand": "toom",
+      "distance_m": 0.0,
+      "first_name": "Toom Baumarkt",
+      "second_name": "TOOM Baumarkt",
+      "status": "requires_review"
+    },
+    {
+      "first_id": "way/1232728098",
+      "second_id": "way/1239444840",
+      "brand": "hornbach",
+      "distance_m": 63.02,
+      "first_name": "Hornbach Drive In Baustoffzentrum",
+      "second_name": "Hornbach Binzen",
+      "status": "requires_review"
+    }
+  ],
+  "facility_candidates": [
+    {
+      "source_id": "node/314874378",
+      "name": "Hornbach",
+      "branch": "Drive In",
+      "brand": "hornbach"
+    },
+    {
+      "source_id": "node/1349425813",
+      "name": "HORNBACH",
+      "branch": "Baumarkt Drive In",
+      "brand": "hornbach"
+    },
+    {
+      "source_id": "node/6614925037",
+      "name": "Hornbach Drive In",
+      "branch": null,
+      "brand": "hornbach"
+    },
+    {
+      "source_id": "node/11435341891",
+      "name": "Hornbach Abholzentrum",
+      "branch": null,
+      "brand": "hornbach"
+    },
+    {
+      "source_id": "way/48580199",
+      "name": "Hornbach",
+      "branch": "Baustoffzentrum",
+      "brand": "hornbach"
+    },
+    {
+      "source_id": "way/102783843",
+      "name": "Union Bauzentrum Hornbach",
+      "branch": "Baustoff Union",
+      "brand": "hornbach"
+    },
+    {
+      "source_id": "way/1133584487",
+      "name": "Hornbach",
+      "branch": "Baustoffzentrum",
+      "brand": "hornbach"
+    },
+    {
+      "source_id": "way/1232728098",
+      "name": "Hornbach Drive In Baustoffzentrum",
+      "branch": null,
+      "brand": "hornbach"
+    },
+    {
+      "source_id": "way/1251557822",
+      "name": "Hornbach Baustoff-Zentrum",
+      "branch": "Baustoff Zentrum",
+      "brand": "hornbach"
+    }
+  ]
+}

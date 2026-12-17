@@ -1,0 +1,51 @@
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: iris-postgis
+
+    environment:
+      POSTGRES_DB: iris_dev
+      POSTGRES_USER: iris_user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+
+    ports:
+      - "127.0.0.1:5433:5432"
+
+    volumes:
+      - iris_pgdata:/var/lib/postgresql/data
+      - ./sql/01_create_staging.sql:/docker-entrypoint-initdb.d/99_create_staging.sql:ro
+
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U iris_user -d iris_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+    restart: unless-stopped
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: task-cre-35:1.0
+
+    environment:
+      DB_URI: postgresql+psycopg://iris_user:${POSTGRES_PASSWORD}@db:5432/iris_dev
+
+    volumes:
+      - ./data:/app/data:ro
+      - ./output:/app/output
+
+    depends_on:
+      db:
+        condition: service_healthy
+
+    profiles:
+      - pipeline
+
+    command: ["python", "load_to_postgis.py"]
+
+volumes:
+  iris_pgdata:

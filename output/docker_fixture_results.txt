@@ -1,0 +1,31 @@
+=== TASK-CRE-35 OFFLINE FIXTURE DEMO ===
+Fixture stores: 2
+Source features: 365
+
+Store: toom Baumarkt
+Roof footprint proxy: 19176.28 m²
+Operator-matched parking: None m²
+Roof status: shared_building_footprint
+Parking status: unverified
+
+Store: Hornbach
+Roof footprint proxy: 13005.42 m²
+Operator-matched parking: 9830.79 m²
+Roof status: spatial_candidate
+Parking status: operator_or_brand_match
+
+=== FIXTURE SUMMARY ===
+{
+  "mode": "offline_fixture",
+  "source_features": 365,
+  "processed_stores": 2,
+  "valid_buildings": 289,
+  "valid_parking_polygons": 74,
+  "rejected_features": 0,
+  "network_requests": 0,
+  "database_writes": 0,
+  "execution_time_seconds": 0.09,
+  "success": true
+}
+
+OFFLINE FIXTURE DEMO COMPLETED

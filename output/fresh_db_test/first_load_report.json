@@ -1,0 +1,18 @@
+{
+  "processed_records": 400,
+  "inserted": 400,
+  "updated": 0,
+  "unchanged": 0,
+  "failed": 0,
+  "rows_before": 0,
+  "rows_after": 400,
+  "unique_source_ids": 400,
+  "incorrect_store_srid": 0,
+  "invalid_store_geometries": 0,
+  "database": "iris_dev",
+  "schema": "iris_staging",
+  "table": "commercial_poi_staging",
+  "postgis_version": "3.4.3",
+  "transaction_committed": true,
+  "execution_time_seconds": 1.14
+}
