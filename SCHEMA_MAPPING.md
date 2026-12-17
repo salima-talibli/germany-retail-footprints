@@ -1,6 +1,6 @@
 # TASK-CRE-35 — Proposed staging schema mapping
 
-Target: `iris_staging.commercial_poi_staging`. Local implementation only; official DDL and integration contract require confirmation from Tariq. All geometry columns use SRID 25832. Areas are square metres. Source: `output/commercial_poi_final.json`.
+The local staging table is `iris_staging.commercial_poi_staging`. Geometry columns use SRID 25832 and areas are in square metres. Input records come from `output/commercial_poi_final.json`.
 
 | JSON field(s) | Database column(s) | Type / meaning |
 |---|---|---|
